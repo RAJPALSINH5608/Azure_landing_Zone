@@ -13,3 +13,8 @@ variable "vnet_map" {
 variable "subnets_map" {
   type = map(any)
 }
+
+variable "vms" {
+  type = map(any)
+
+}

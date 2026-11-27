@@ -1,5 +1,5 @@
 resource "azurerm_virtual_network" "testing_vnet" {
- 
+
   for_each            = var.vnet
   name                = each.value.name
   location            = each.value.location

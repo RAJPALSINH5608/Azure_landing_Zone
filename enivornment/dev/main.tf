@@ -20,3 +20,9 @@ module "subnets" {
   source     = "../../modules/azurerm_subnet"
   subnets    = var.subnets_map
 }
+
+module "virtual_machine" {
+  depends_on = [module.subnets, module.resource_group]
+  source     = "../../modules/virtual_machine"
+  vms        = var.vms
+}
